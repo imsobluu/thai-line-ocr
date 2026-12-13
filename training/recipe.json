@@ -1,0 +1,4 @@
+{
+  "method": "Quantization-aware fine-tuning used CTC loss and FP32 distillation on 1024 lines from synthetic strings and template labels.",
+  "blind_evaluation": false
+}
